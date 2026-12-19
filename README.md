@@ -35,3 +35,12 @@ Per project constraints, the solution uses **only** a custom-trained neural netw
 1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+
+2. **Prepare input data:**
+   Place `test.csv` in the project root directory. The training dataset (`divaroffical/real_estate_ads`, `residential-sell` split) is downloaded automatically via Hugging Face `datasets`.
+
+3. **Run the pipeline:**
+   Open `divar_price_predictor.ipynb` and run all cells top-to-bottom (GPU recommended). The notebook trains all 5 folds, logs out-of-fold validation diagnostics by property type, and outputs `submission.csv`.
+
+## License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
